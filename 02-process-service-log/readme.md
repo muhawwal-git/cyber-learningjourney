@@ -353,3 +353,20 @@ Pada bagian ini, saya mempelajari tiga materi utama:
 3. **Log Management:** Membaca dan menganalisis log menggunakan `journalctl`.
 
 Materi ini menjadi dasar untuk mempelajari Linux Security dan sistem monitoring pada tahap berikutnya.
+
+## Daily Learning Journal
+
+### Materi
+Process, Service, and Log Management
+
+### Hal yang Saya Pahami
+- saya memahami penjelasan dan mmapu membaca process, service dan log management
+- saya mampu menjalankan dan menghnetikan process dan service
+- 
+### Hal yang Masih Membingungkan
+- Perbedaan usermod -aG dan -G.
+- Kapan harus menggunakan SIGKILL.
+
+### Kesimpulan
+Hari ini saya belajar mengelola process,
+service, dan membaca log Linux.
